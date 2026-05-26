@@ -34,8 +34,9 @@
 6. [Articles](#articles)
 7. [Community Templates](#community-templates)
 8. [External Resources](#external-resources)
-9. [Contribution Guidelines](#contribution-guidelines)
-10. [Contributors](#contributors)
+9. [Developer Tools & Ecosystem](#developer-tools--ecosystem)
+10. [Contribution Guidelines](#contribution-guidelines)
+11. [Contributors](#contributors)
 
 ---
 
@@ -218,6 +219,42 @@ Explore resources outside of official channels for additional insights and persp
 - [AnyType Reddit Community](https://www.reddit.com/r/AnyType/): Join the Reddit community to connect with other AnyType users, ask questions, and share your experiences
 
 - [AnyType Blog](https://blog.anytype.io/): Read the official blog for updates, tips, and feature highlights
+
+---
+## Developer Tools & Ecosystem
+
+> A curated list of SDKs, integrations, extensions, and CLI tools built around the Anytype API. For the full list, visit the [official examples overview](https://developers.anytype.io/docs/examples/overview).
+
+### Official Developer Resources
+
+- [Anytype API Docs](https://developers.anytype.io/) — Official API documentation, guides, and reference
+- [Anytype API GitHub](https://github.com/anyproto/anytype-api) — Source and community project submissions
+- [Anytype CLI](https://developers.anytype.io/docs/examples/featured/cli) — Run Anytype as a headless server for automation and scripting
+- [Anytype MCP Server](https://developers.anytype.io/docs/examples/featured/mcp) — Integrate Anytype with AI assistants using the Model Context Protocol
+- [Raycast Extension](https://developers.anytype.io/docs/examples/featured/raycast) — Manage your Anytype workspace directly from Raycast
+- [Daily Journal in Python](https://developers.anytype.io/docs/examples/featured/journal) — Official example: create and manage a daily journal via the API
+
+### SDKs & API Clients
+
+| Project | Language |
+|---------|----------|
+| [Python Client for Anytype](https://developers.anytype.io/docs/examples/community/charlesneimog-anytype-client) | Python |
+| [Anytype Go SDK](https://developers.anytype.io/docs/examples/community/epheo-anytype-go) | Go |
+| [Anytype Python Client](https://developers.anytype.io/docs/examples/community/beaucronin-anytype-python-client) | Python (async) |
+| [Anytype Rust Library](https://developers.anytype.io/docs/examples/community/lanesawyer-anytype_rs) | Rust |
+| [Anytype.NET](https://developers.anytype.io/docs/examples/community/glabular-anytype-net) | .NET |
+
+### Integrations & Automation
+
+- [n8n Anytype Node](https://developers.anytype.io/docs/examples/community/splch-n8n-nodes-anytype) — Community n8n node for workflow automation with the Anytype API
+- [Anytype MCP (Semantic Search)](https://developers.anytype.io/docs/examples/community/wethegreenpeople-anytype-mcp) — MCP server enabling semantic search and RAG over your Anytype documents
+- [Anytype LangChain Document Loader](https://developers.anytype.io/docs/examples/community/littlehongman-anytype-loader) — Load Anytype documents into LangChain with sync/async and pagination support
+
+### Extensions & CLI Tools
+
+- [Save to Anytype](https://developers.anytype.io/docs/examples/community/lazjedi-save-to-anytype) — Browser extension to clip web pages and selected text as Markdown into Anytype
+- [Global Search CLI](https://developers.anytype.io/docs/examples/community/mowbraym-anytype-global-search) — Command-line utility for cross-space search via the Anytype API
+
 
 ---
 
