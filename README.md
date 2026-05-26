@@ -15,18 +15,31 @@
 
 ![logo](resources/temp-2.jpeg "AnyType Template")
 
-## 🧾 Contents
+## Contents
 
-1. [Official Documentation](#📝official-documentation)
-2. [Tutorials](#▶-youtube-tutorials)
-3. [Community Templates](#🖼-community-templates)
-4. [External Resources](#🔗external-resources)
-5. [Contribution Guidelines](#contribution-guidelines)
-6. [Our Repo Tutorials and Resources](#💿-our-repo-tutorials-and-resources)
+1. [My thoughts about AnyType and How I Learned It Quickly](#my-thoughts-about-anytype-and-how-i-learned-it-quickly)
+2. [Core Concepts](#core-concepts)
+   - [AnyType Categories](#anytype-categories)
+   - [Objects In AnyType](#objects-in-anytype)
+   - [Blocks](#blocks)
+   - [Types](#types)
+   - [Relations](#relations)
+   - [Set In AnyType](#set-in-anytype)
+   - [Collections](#collections)
+   - [Equivalents names](#equivalents-names)
+3. [Official Documentation](#official-documentation)
+   - [Contacts](#contacts)
+4. [Our Repo Tutorials and Resources](#our-repo-tutorials-and-resources)
+5. [Youtube Tutorials](#youtube-tutorials)
+6. [Articles](#articles)
+7. [Community Templates](#community-templates)
+8. [External Resources](#external-resources)
+9. [Contribution Guidelines](#contribution-guidelines)
+10. [Contributors](#contributors)
 
 ---
 
-# 🧠 My thoughts about AnyType and How I Learned It Quickly  
+# My thoughts about AnyType and How I Learned It Quickly  
 
 - How Anytype stores Pages?
 - Sets vs Collections?
@@ -35,7 +48,9 @@
 - How it connects Pages?
 - Why it use technical terms rather than everyday words (Collections, Sets, Object, Graph, Relations, Type, Space, ...)?
 
-## 🎛 AnyType Categories
+## Core Concepts
+
+### AnyType Categories
 
 - **Groups**
   - Set: filtered by one Object type (notes...)
@@ -47,26 +62,26 @@
   - Notes
   - ...
 
-## 🗄 Objects In AnyType
+### Objects In AnyType
 
 - In Anytype we have the concept that everything you create is an Object: Pages, Notes, Recipes, Books, Movies, Audio, Humans, everything!
 - These are all Objects that are organized and categorized by Types
 - You can connect different Types by Relations and see how this is visualized on the Graph
 
-## ✏ Blocks
+### Blocks
 
 - Objects are made up of different types of blocks to organize your information
 - The place where all of these Blocks live together is called the Canvas
 - Anytype's block-based editor works very similarly to that of blogging sites or website builders
 
-## Types
+### Types
 
 - Types are the classification system we use to categorize Objects
 - Every object has a Type, which is defined at the time of Object creation (and can be changed later)
 - Different Types are used to define Objects which are categorically different from each other
 - Examples of Types you might have in your Graph: Task, Note, Book, Movie, Idea
 
-## Relations
+### Relations
 
 Relations are key to organizing and connecting your Objects and knowledge in Anytype. There are two functions that Relations serve in Anytype:
 
@@ -78,7 +93,7 @@ Relations are key to organizing and connecting your Objects and knowledge in Any
   - Returning to the example of a Task, you can add the Relation: Assignee, and assign another Object in your Anytype to this task
   - As above, you can view the Assignees as Relations in Set view, or in Graph view
 
-## 🗄 Set In AnyType
+### Set In AnyType
 
 - A live search of all Objects which share a common Type or Relation
 - Sets don't store Objects like regular databases
@@ -94,7 +109,7 @@ Relations are key to organizing and connecting your Objects and knowledge in Any
   - Here you can toggle on/off any Relations that you would like to see, add another Relation or new relation, and edit the View of the Set here
   - You can add any Relations to be automatically added to your Objects, by adding them in the creation process of your Type
 
-## 📁 Collections
+### Collections
 
 - A folder-like structure where where you can visualize and batch edit objects of any type
 - These are similar to Sets in their appearance and layout, however functioning differently
@@ -105,7 +120,7 @@ Relations are key to organizing and connecting your Objects and knowledge in Any
 
 ---
 
-## ⚡ Equivalents names
+## Equivalents names
 
 |Anytype names | Sample Names |
 |:-:|:-|
@@ -138,21 +153,21 @@ Relations are key to organizing and connecting your Objects and knowledge in Any
 - [ANY Experience Gallery](https://gallery.any.coop/)
   - Explore experiences made by power users, Simply install to your space and boost up your workflow
 
-## 📪 Contacts
+### Contacts
 
  [X](https://twitter.com/AnytypeLabs) |  [github](https://github.com/anyproto) |  [telegram](https://t.me/anytype)
 
 ---
 
-## 💿 Our Repo Tutorials and Resources
+## Our Repo Tutorials and Resources
 
-- [Quick Start with Any type](Tutorial/Quck%20Start.md)
+- [Quick Start with AnyType](Tutorial/Quick%20Start.md)
 - [Comparison AnyType vs Notion Terms and Features](Tutorial/anytype-vs-notion-terms.md)
-- [markdown sheat sheet](Tutorial/markdown-sheat-sheet.md)
+* [Markdown Cheat Sheet](Tutorial/markdown-cheat-sheet.md)
 
-## ▶ Youtube Tutorials
+## Youtube Tutorials
 
-- [AnyType Ofical Youtube channel](https://www.youtube.com/@Anytype/videos)
+- [AnyType Official Youtube channel](https://www.youtube.com/@Anytype/videos)
 - [A step-by-step guide for beginners to kickstart their journey with AnyType.](https://www.youtube.com/@pianomacpower)
 - [Our Review: Testing the PARA Method in Anytype](https://youtu.be/rgBS46Scw4Q?si=x2O78MTWyLh78epj)
 - [Anytype tutorial - Offline Notes Initial Setup +Tips (Jan 2024)](https://youtu.be/Ts4PyVZ1R7o?si=Q0UhWjhmRX-Wmdxi)
@@ -175,7 +190,7 @@ Relations are key to organizing and connecting your Objects and knowledge in Any
 
 ---
 
-## 📄 Articles  
+## Articles
 
 - [Why Anytype is the Future of Note-Taking](https://medium.com/predict/why-anytype-is-the-future-of-note-taking-b75a98688192)
 - [Anytype App Review: A Notion Killing Notes App?](https://toolfinder.co/tools/anytype)
@@ -186,7 +201,7 @@ Relations are key to organizing and connecting your Objects and knowledge in Any
 
 ---
 
-## 🖼 Community Templates
+## Community Templates
 
 Browse and use templates created by the AnyType community to jumpstart your projects and workflows.
 
@@ -196,7 +211,7 @@ Browse and use templates created by the AnyType community to jumpstart your proj
 
 ---
 
-## 🔗 External Resources
+## External Resources
 
 Explore resources outside of official channels for additional insights and perspectives.
 
